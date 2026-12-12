@@ -1,2 +1,1 @@
-echo "STATUS: OK"
-echo "Проверка разделов"
+echo "STATUS: ERROR"
